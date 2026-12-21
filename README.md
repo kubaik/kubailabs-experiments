@@ -55,3 +55,7 @@ python -m pytest -q tests                                    # all, with claim +
 Each experiment prints `TITLE:` (and optionally `SCOPE:`) followed by markdown;
 the blog embeds that output verbatim. Shared helpers (mock provider, simulated
 clock, table formatting) live in [`_lib/sim.py`](_lib/sim.py).
+
+## License
+
+[MIT](LICENSE). The articles on kubailabs.com are not covered by this license.
